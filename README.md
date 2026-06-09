@@ -27,6 +27,8 @@ An AI-powered Resume and Cover Letter Generator built with Streamlit, Google Gem
 ✅ Download generated resume as a Word document (.docx)
 
 ✅ Simple and user-friendly Streamlit interface
+<img width="1072" height="396" alt="Screenshot 2026-06-09 114658" src="https://github.com/user-attachments/assets/ceb4444e-7922-464a-9203-7e23cb2f4700" />
+
 
 **Tech Stack**
 Python
